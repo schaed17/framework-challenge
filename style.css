@@ -1,0 +1,53 @@
+:root {
+  --pitch: #0b6b3a;
+  --pitch-dark: #063d22;
+  --gold: #f5c518;
+}
+
+.email { max-width: 640px; }
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  background: var(--pitch);
+  color: #fff;
+}
+
+.hero {
+  background:
+    radial-gradient(circle at 50% 115%, transparent 0 28%, rgba(255,255,255,.25) 28.3% 28.8%, transparent 29%),
+    repeating-linear-gradient(90deg, rgba(255,255,255,.05) 0 48px, transparent 48px 96px),
+    linear-gradient(160deg, var(--pitch), var(--pitch-dark));
+}
+.kicker { letter-spacing: .15em; color: var(--gold); }
+.hero-copy { max-width: 28rem; }
+
+.promo {
+  border: 2px dashed var(--pitch);
+  color: var(--pitch);
+  letter-spacing: .2em;
+  cursor: help;
+}
+
+.product-img {
+  height: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3.5rem;
+  background: linear-gradient(135deg, #e9f7ef, #cdebd9);
+}
+.product { transition: transform .2s ease, box-shadow .2s ease; }
+.product:hover { transform: translateY(-4px); box-shadow: 0 .75rem 1.5rem rgba(0,0,0,.12) !important; }
+
+.btn-pitch {
+  --bs-btn-bg: var(--pitch);
+  --bs-btn-border-color: var(--pitch);
+  --bs-btn-color: #fff;
+  --bs-btn-hover-bg: var(--pitch-dark);
+  --bs-btn-hover-border-color: var(--pitch-dark);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-active-bg: var(--pitch-dark);
+}
+
+.nation { background: var(--pitch-dark); color: #fff; }
